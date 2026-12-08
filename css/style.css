@@ -245,9 +245,9 @@ img {
 }
 
 .bluesky-icon {
-  width: 4em;
-  height: 4em;
-  vertical-align: middle;
+  display: block;
+  width: 3.4em;
+  height: 3.4em;
 }
 
 /*--------------------------------
@@ -285,6 +285,17 @@ img {
 ---------------------------------*/
 .contact {
   text-align: center;
+}
+
+.contact-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-item {
+  display: inline-flex;
+  align-items: center;
 }
 
 .contact-item:not(:last-child) {
