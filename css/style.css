@@ -153,14 +153,14 @@ img {
 }
 
 .mv-title {
-  font-size: 60px;
+  font-size: 20px;
   font-weight: bold;
   line-height: 1.2;
   margin-bottom: 5px;
   letter-spacing: .1em;
 }
 .mv-subtitle {
-  font-size: 20px;
+  font-size: 60px;
   font-weight: bold;
   line-height: 1;
   margin-bottom: 40px;
@@ -242,6 +242,12 @@ img {
 
 .skill-img-size {
   font-size: 4em; 
+}
+
+.bluesky-icon {
+  width: 4em;
+  height: 4em;
+  vertical-align: middle;
 }
 
 /*--------------------------------
@@ -450,10 +456,10 @@ img {
   }
 
   .mv-title {
-    font-size: 30px;
+    font-size: 16px;
   }
   .mv-subtitle {
-    font-size: 16px;
+    font-size: 30px;
     margin-bottom: 20px;
   }
 
